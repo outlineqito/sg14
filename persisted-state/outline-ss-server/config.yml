@@ -16,14 +16,6 @@ keys:
     port: 35847
     secret: xfvQESashF4QMXGJnRgmkE
   - cipher: chacha20-ietf-poly1305
-    id: '4'
-    port: 35847
-    secret: BD5lN0knNahsg9eN2tQ1ji
-  - cipher: chacha20-ietf-poly1305
-    id: '5'
-    port: 35847
-    secret: QDjhu4fTqLcvjYdi2OOMKq
-  - cipher: chacha20-ietf-poly1305
     id: '6'
     port: 35847
     secret: 26wpk9EUlauuQKTeAgUFYB
@@ -55,10 +47,6 @@ keys:
     id: '13'
     port: 35847
     secret: MRa0mMC3DbDV81dkYDt2x0
-  - cipher: chacha20-ietf-poly1305
-    id: '14'
-    port: 35847
-    secret: l10QcRdRwClba60kw6PVef
   - cipher: chacha20-ietf-poly1305
     id: '15'
     port: 35847
@@ -112,10 +100,6 @@ keys:
     port: 35847
     secret: AkHGNrO7PVVO4kZNra1uKB
   - cipher: chacha20-ietf-poly1305
-    id: '28'
-    port: 35847
-    secret: SJcxthTPfEdAD5hAgCjzo2
-  - cipher: chacha20-ietf-poly1305
     id: '29'
     port: 35847
     secret: ZUPRHyjTsMsnt4QpIRrAzJ
@@ -135,10 +119,6 @@ keys:
     id: '33'
     port: 35847
     secret: GIkaTPc8x6mh7ca1QbMFJV
-  - cipher: chacha20-ietf-poly1305
-    id: '34'
-    port: 35847
-    secret: h2aTJ40FwLHKgb6cmUbKza
   - cipher: chacha20-ietf-poly1305
     id: '35'
     port: 35847
@@ -168,10 +148,6 @@ keys:
     port: 35847
     secret: Gk9XYN2VKE7NUKPHz0WdJu
   - cipher: chacha20-ietf-poly1305
-    id: '42'
-    port: 35847
-    secret: kwZazE2C7w0ub6KuhWpyXt
-  - cipher: chacha20-ietf-poly1305
     id: '43'
     port: 35847
     secret: zHPxHlN5ahJx2wNtQASo1B
@@ -191,10 +167,6 @@ keys:
     id: '47'
     port: 35847
     secret: PnvihdlUNUoGN9A1Pbn8J8
-  - cipher: chacha20-ietf-poly1305
-    id: '48'
-    port: 35847
-    secret: jS0LWYJWpg9k9O07qlLiYa
   - cipher: chacha20-ietf-poly1305
     id: '49'
     port: 35847
