@@ -1,0 +1,17 @@
+{
+	"ulid": "01K4BX35R2R9MDMR018QVMK3XT",
+	"minTime": 1757030409660,
+	"maxTime": 1757037600000,
+	"stats": {
+		"numSamples": 230040,
+		"numSeries": 1917,
+		"numChunks": 1917
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01K4BX35R2R9MDMR018QVMK3XT"
+		]
+	},
+	"version": 1
+}

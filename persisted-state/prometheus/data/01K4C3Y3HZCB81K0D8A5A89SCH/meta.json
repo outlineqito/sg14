@@ -1,0 +1,17 @@
+{
+	"ulid": "01K4C3Y3HZCB81K0D8A5A89SCH",
+	"minTime": 1757037609660,
+	"maxTime": 1757044800000,
+	"stats": {
+		"numSamples": 230134,
+		"numSeries": 1920,
+		"numChunks": 1920
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01K4C3Y3HZCB81K0D8A5A89SCH"
+		]
+	},
+	"version": 1
+}
